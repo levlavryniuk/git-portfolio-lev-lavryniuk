@@ -1,4 +1,4 @@
-package com.example;
+package.example;
 public class Constants {
-    public static final String APP_NAME = "Calculator v1";
+    public static final String APP_NAME = "Feature branch calc";
 }
